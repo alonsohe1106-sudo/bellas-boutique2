@@ -1,0 +1,13 @@
+
+/* Checkout form additions */
+.bb-order-form-modal { max-height: 90vh; overflow-y: auto; }
+.bb-order-form { display: grid; gap: 14px; margin-top: 20px; }
+.bb-order-form h3 { margin: 4px 0 2px; font-family: inherit; font-size: 15px; letter-spacing: 1.5px; text-transform: uppercase; }
+.bb-order-form label { display: grid; gap: 6px; font-size: 12px; letter-spacing: .4px; color: #5b4a3f; }
+.bb-order-form input, .bb-order-form textarea, .bb-order-form select { width: 100%; box-sizing: border-box; border: 1px solid #d8c9b5; background: #fffdf9; color: #34251e; padding: 11px 12px; font: inherit; border-radius: 2px; outline: none; }
+.bb-order-form input:focus, .bb-order-form textarea:focus, .bb-order-form select:focus { border-color: #a98a57; box-shadow: 0 0 0 2px rgba(169,138,87,.12); }
+.bb-order-form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.bb-shipping-line { padding-top: 2px; padding-bottom: 2px; }
+.bb-order-total { border-top: 1px solid #d8c9b5; padding-top: 12px; font-weight: 700; }
+.bb-order-form button:disabled { opacity: .6; cursor: wait; }
+@media (max-width: 600px) { .bb-order-form-row { grid-template-columns: 1fr; } .bb-order-form-modal { width: calc(100% - 28px); max-height: 94vh; } }
